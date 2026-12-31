@@ -1,0 +1,14 @@
+{
+  "name": "northstar-sat-api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --local --port 8787",
+    "bundle": "node scripts/bundle.mjs",
+    "schema:local": "wrangler d1 execute northstar-sat --local --file=schema.sql"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "wrangler": "^4.16.0"
+  }
+}
