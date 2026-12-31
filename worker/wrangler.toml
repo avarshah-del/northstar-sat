@@ -1,0 +1,16 @@
+name = "northstar-sat-api"
+main = "bundle/worker.js"
+compatibility_date = "2026-01-15"
+workers_dev = true
+
+# Replace database_id after `npx wrangler d1 create northstar-sat`.
+# Local `wrangler dev` uses a local D1 database and does not need a real id.
+[[d1_databases]]
+binding = "DB"
+database_name = "northstar-sat"
+database_id = "00000000-0000-0000-0000-000000000000"
+
+[vars]
+GROQ_MODEL = "llama-3.3-70b-versatile"
+PUBLIC_APP_ORIGIN = "https://avarshah-del.github.io"
+PUBLIC_APP_PATH = "/northstar-sat/"
